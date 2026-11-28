@@ -45,7 +45,8 @@ const CHAINS = {
   "humans-to-mars": "People flying to Mars",
   "ai-exceeds-humans": "AI smarter than all humans combined",
   "hologram-in-the-room": "Talking to someone as a hologram in the room",
-  "ai-smarter-than-any-human": "AI smarter than any single human"
+  "ai-smarter-than-any-human": "AI smarter than any single human",
+  "starship-full-reuse": "Fully reusable Starship"
 };
 
 const PREDICTIONS = [
@@ -156,6 +157,33 @@ const PREDICTIONS = [
     evidence_url: "https://electrek.co/2026/04/10/tesla-fsd-supervised-approved-netherlands-rdw-europe/",
     checked_on: "2026-11-16",
     notes: "\"Next month\" read as February 2026. The Dutch regulator RDW approved FSD (Supervised) on April 10, 2026, about six weeks late; several EU countries have recognised it since, and EU-wide approval was still pending at the check date. Timestamp left empty: checked against CNBC's live recording (about 22:13 there)."
+  },
+  {
+    id: "em-2026-starship-full-reuse-this-year",
+    speaker: "Elon Musk",
+    claim: "So Starship, hopefully this year we should prove full reusability for Starship, which will be a profound invention.",
+    said_on: "2026-01-22",
+    source_url: "https://www.youtube.com/watch?v=IgifEgm1-e0",
+    source_time: "",
+    deadline: "2026-12-31",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-11-28",
+    notes: "Hedged (\"hopefully\"). Full reusability read as catching both the booster and the ship and flying them again. On November 14, 2026 (Flight 15) the tower caught Ship 42, the first upper-stage catch, but the booster on that flight was lost. Flight 16 was reportedly targeted for December. Timestamp left empty: checked against CNBC's live recording (about 23:55 there).",
+    chain: "starship-full-reuse"
+  },
+  {
+    id: "em-2026-humanoid-robot-for-everyone",
+    speaker: "Elon Musk",
+    claim: "But if you have billions of humanoid robots, and I think there will be, I think everyone on Earth is going to have one and going to want one.",
+    said_on: "2026-01-22",
+    source_url: "https://www.youtube.com/watch?v=IgifEgm1-e0",
+    source_time: "",
+    deadline: "",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-11-28",
+    notes: "No date was given, so there is no deadline. In the same talk he predicted there will be more robots than people. Timestamp left empty: checked against CNBC's live recording (about 9:05 there)."
   },
   // Source: "Elon Musk Just Predicted the Next 3 Years (Ron Baron Full Interview)", YouTube, published 2026-11-06.
   {
@@ -1409,7 +1437,8 @@ const PREDICTIONS = [
     status: "pending",
     evidence_url: "",
     checked_on: "2026-11-13",
-    notes: "Three parts: catching the booster, catching the ship, and over 100 tons to a useful orbit, with Starship version 3. He repeats \"next year\" for full reusability at 24:05."
+    notes: "Three parts: catching the booster, catching the ship, and over 100 tons to a useful orbit, with Starship version 3. He repeats \"next year\" for full reusability at 24:05.",
+    chain: "starship-full-reuse"
   },
   {
     id: "em-2025-ai-smarter-than-any-human-next-year",
