@@ -5,7 +5,7 @@
  * Fields (all strings; use "" when a value is unknown, and say so in notes):
  *
  *   id            Short unique identifier, e.g. "em-2024-robotaxi".
- *   speaker       One of: "Elon Musk", "Jensen Huang", "Mark Zuckerberg", "Jeff Bezos".
+ *   speaker       One of: "Elon Musk", "Jensen Huang", "Mark Zuckerberg", "Jeff Bezos", "Geoffrey Hinton".
  *   claim         Exact quote, or wording as close to the speaker's as possible.
  *   said_on       Date of the statement, "YYYY-MM-DD".
  *   source_url    Link to the interview, post or transcript.
@@ -1615,5 +1615,20 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-11-27",
     notes: "About the pace of adding AI computing capacity on the ground (\"this is terrestrially\"). He said the current pace is about half a gigawatt a month, measured as power at the power plant. Checked against public figures showing more than one gigawatt of AI compute added per month by the end of 2027."
+  },
+
+  // Source: "Geoff Hinton: On Radiology", Creative Destruction Lab, YouTube, published 2016-11-24.
+  {
+    id: "gh-2016-stop-training-radiologists",
+    speaker: "Geoffrey Hinton",
+    claim: "People should stop training radiologists now. It's just completely obvious that within five years deep learning is going to do better than radiologists… It might be ten years, but we've got plenty of radiologists already.",
+    said_on: "2016-10-27",
+    source_url: "https://www.youtube.com/watch?v=2HMPRXstSvQ",
+    source_time: "0:30",
+    deadline: "2021-10-27",
+    status: "not_happened",
+    evidence_url: "https://www.nytimes.com/2025/05/14/technology/ai-jobs-radiologists-mayo-clinic.html",
+    checked_on: "2026-11-30",
+    notes: "Said at the 2016 Machine Learning and the Market for Intelligence conference in Toronto, dated October 27, 2016 by Creative Destruction Lab; the clip was published November 24. Deadline: \"within five years\". Even counting his \"might be ten years\", radiologists were not replaced: The New York Times reported in May 2025 that Mayo Clinic's radiology staff grew 55% after 2016, to more than 400, and Hinton said he had spoken too broadly."
   }
 ];
