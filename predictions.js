@@ -1630,5 +1630,20 @@ const PREDICTIONS = [
     evidence_url: "https://www.nytimes.com/2025/05/14/technology/ai-jobs-radiologists-mayo-clinic.html",
     checked_on: "2026-11-30",
     notes: "Said at the 2016 Machine Learning and the Market for Intelligence conference in Toronto, dated October 27, 2016 by Creative Destruction Lab; the clip was published November 24. Deadline: \"within five years\". Even counting his \"might be ten years\", radiologists were not replaced: The New York Times reported in May 2025 that Mayo Clinic's radiology staff grew 55% after 2016, to more than 400, and Hinton said he had spoken too broadly."
+  },
+
+  // Source: "God Coded, Episode 1: Elon Musk", Tablet Studios, published 2026-12-01.
+  {
+    id: "em-2026-somebody-will-worship-ai",
+    speaker: "Elon Musk",
+    claim: "Well, if we're not now, we probably will be… Inevitably, somebody's going to worship AI or SI.",
+    said_on: "2026-12-01",
+    source_url: "https://www.tabletmag.com/podcasts/god-coded/god-coded-episode-one-elon-musk-261201",
+    source_time: "8:24",
+    deadline: "",
+    status: "happened",
+    evidence_url: "https://www.bloomberg.com/news/articles/2023-11-23/anthony-levandowski-reboots-the-church-of-artificial-intelligence",
+    checked_on: "2026-12-05",
+    notes: "Asked whether people are being idolatrous with AI. It had already happened before he said it: former Google engineer Anthony Levandowski founded the Way of the Future church around AI in 2015, dissolved it in 2021 (Axios) and said in November 2023 that he was reviving it (Bloomberg). Date is the episode's publication; the recording date is not given. No deadline."
   }
 ];
