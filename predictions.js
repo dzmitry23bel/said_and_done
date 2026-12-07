@@ -5,7 +5,7 @@
  * Fields (all strings; use "" when a value is unknown, and say so in notes):
  *
  *   id            Short unique identifier, e.g. "em-2024-robotaxi".
- *   speaker       One of: "Elon Musk", "Jensen Huang", "Mark Zuckerberg", "Jeff Bezos", "Geoffrey Hinton".
+ *   speaker       One of: "Elon Musk", "Jensen Huang", "Mark Zuckerberg", "Jeff Bezos", "Geoffrey Hinton", "Bill Gates".
  *   claim         Exact quote, or wording as close to the speaker's as possible.
  *   said_on       Date of the statement, "YYYY-MM-DD".
  *   source_url    Link to the interview, post or transcript.
@@ -1645,5 +1645,20 @@ const PREDICTIONS = [
     evidence_url: "https://www.bloomberg.com/news/articles/2023-11-23/anthony-levandowski-reboots-the-church-of-artificial-intelligence",
     checked_on: "2026-12-05",
     notes: "Asked whether people are being idolatrous with AI. It had already happened before he said it: former Google engineer Anthony Levandowski founded the Way of the Future church around AI in 2015, dissolved it in 2021 (Axios) and said in November 2023 that he was reviving it (Bloomberg). Date is the episode's publication; the recording date is not given. No deadline."
+  },
+
+  // Source: CNN, Anderson Cooper 360 interview after Gates's August 2026 AI essay (video via Newsweek's coverage).
+  {
+    id: "bg-2026-20-years-then-abundance",
+    speaker: "Bill Gates",
+    claim: "We have the next 20 years where the AIs are not able to make all the food and do the manufacturing and, you know, maintain all the robots. And so you'll have, once you get to that 20 year period, you'll have deep purpose issues, but you'll have a lot of abundance.",
+    said_on: "2026-08-26",
+    source_url: "https://www.newsweek.com/bill-gates-says-silence-on-ai-drove-him-to-raise-alarm-12373069",
+    source_time: "",
+    deadline: "2046-08-26",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-07",
+    notes: "Timestamp left empty: the clip we have is a CNN excerpt, about 6:56 into it. Approximate date: the interview aired shortly after his AI essay of August 26, 2026; the exact air date is not confirmed. Deadline: twenty years from that date. Checked against AI and robots producing most food and manufacturing and maintaining robots, with broad material abundance."
   }
 ];
