@@ -1728,5 +1728,33 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-12-08",
     notes: "Two claims in one sentence, checked together: billions of robots in use, and AI (\"SI\", superintelligence) orders of magnitude smarter than all humans combined. Deadline: the upper end, fifteen years after publication."
+  },
+
+  // Source: "OpenAI CEO on Why The Future is Getting Harder to Predict", a16z (YouTube), published 2026-12-06.
+  {
+    id: "sa-2026-ai-finds-crypto-flaws",
+    speaker: "Sam Altman",
+    claim: "…clearly the models have been getting better at math very rapidly and I expect that to continue and I expect lots of models around the world to get very good at math and I expect models that are very good at math to find serious flaws in current cryptographic systems.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=oXqDllZfe5g",
+    source_time: "1:31",
+    deadline: "",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "Asked why OpenAI joined other companies in calling for a faster move to post-quantum encryption. He adds: \"I don't know of an impending immediate crisis.\" No deadline. Checked against a public report that an AI model found a serious flaw in a widely used cryptographic system."
+  },
+  {
+    id: "sa-2026-labs-agree-intelligence-cap",
+    speaker: "Sam Altman",
+    claim: "But on this one of like the like the whole thing we're doing here, I am reasonably optimistic that we can get get to agreement.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=oXqDllZfe5g",
+    source_time: "15:08",
+    deadline: "",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "About OpenAI's proposal for a common limit on how smart AI models can be relative to people, gated on safety (a \"perplexity cap\"), which he says OpenAI is discussing with other labs. Hedged (\"reasonably optimistic\"). No deadline. Checked against a public agreement on such a limit between OpenAI and other leading AI labs."
   }
 ];
