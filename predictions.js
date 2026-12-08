@@ -1660,5 +1660,73 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-12-07",
     notes: "Timestamp left empty: the clip we have is a CNN excerpt, about 6:56 into it. Approximate date: the interview aired shortly after his AI essay of August 26, 2026; the exact air date is not confirmed. Deadline: twenty years from that date. Checked against AI and robots producing most food and manufacturing and maintaining robots, with broad material abundance."
+  },
+
+  // Source: "The Singularity is Here with Elon Musk", Tim Pool Show (YouTube), published 2026-12-06.
+  {
+    id: "em-2026-starship-mars-landing-5-6y",
+    speaker: "Elon Musk",
+    claim: "I I think we'll I think I think it's I don't want to jinx it, but I think SpaceX will probably land a Starship on Mars in within five or six years… No not with people initially because we need to make sure the landing system works.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=JtqP8AufO64",
+    source_time: "1:15:13",
+    deadline: "2032-12-06",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "Asked for his timeline for Mars colonization. A Starship landing on Mars without people; he says crewed flights come after the landing system is proven. Hedged (\"I don't want to jinx it\", \"I think\", \"probably\"). Deadline: the upper end, six years after publication. Checked against a Starship landing intact on the surface of Mars."
+  },
+  {
+    id: "em-2026-moon-uncrewed-landings-2028",
+    speaker: "Elon Musk",
+    claim: "…but for the for the moon, um, I mean, I'm hopeful we we we do uncrewed landings, uh, in 2028.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=JtqP8AufO64",
+    source_time: "1:15:27",
+    deadline: "2028-12-31",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "About SpaceX Starship landings on the Moon without people. Hedged (\"I'm hopeful\"). Checked against an uncrewed Starship landing on the Moon in 2028."
+  },
+  {
+    id: "em-2026-moon-crewed-landings-end-2028",
+    speaker: "Elon Musk",
+    claim: "And and and we've got a decent shot of of doing crewed landings in 28 at the end of 28 on the moon and and then being able to take a shitload of people to the moon.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=JtqP8AufO64",
+    source_time: "1:15:39",
+    deadline: "2028-12-31",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "About SpaceX landing people on the Moon. Hedged (\"a decent shot\"). Checked against a crewed Starship landing on the Moon by the end of 2028."
+  },
+  {
+    id: "em-2026-universal-epic-income-5-10y",
+    speaker: "Elon Musk",
+    claim: "…in terms of of a time frame for let's call it universal epic income uh is it's not that far into the future. I would say somewhere between five or at most 10 years.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=JtqP8AufO64",
+    source_time: "1:20:53",
+    deadline: "2036-12-06",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "He repeats it at 1:31:05: \"Universal epic income in 5 to 10 years is my prediction.\" Earlier he describes it as a future where anyone can go to the Moon or Mars if they want (1:15:47), and agrees that \"by epic you can have anything you want\" (1:21:23). Deadline: the upper end, ten years after publication. Checked against people broadly having access to whatever goods and services they want without needing to work for them."
+  },
+  {
+    id: "em-2026-billions-robots-si-10-15y",
+    speaker: "Elon Musk",
+    chain: "ai-exceeds-humans",
+    claim: "But if you say like where where where are things in 10 to 15 years um there will be most likely billions of robots um and AI will be or SI will be um orders of magnitude smarter than all humans combined.",
+    said_on: "2026-12-06",
+    source_url: "https://www.youtube.com/watch?v=JtqP8AufO64",
+    source_time: "13:16",
+    deadline: "2041-12-06",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-08",
+    notes: "Two claims in one sentence, checked together: billions of robots in use, and AI (\"SI\", superintelligence) orders of magnitude smarter than all humans combined. Deadline: the upper end, fifteen years after publication."
   }
 ];
