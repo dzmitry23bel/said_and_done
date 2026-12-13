@@ -1756,5 +1756,88 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-12-08",
     notes: "About OpenAI's proposal for a common limit on how smart AI models can be relative to people, gated on safety (a \"perplexity cap\"), which he says OpenAI is discussing with other labs. Hedged (\"reasonably optimistic\"). No deadline. Checked against a public agreement on such a limit between OpenAI and other leading AI labs."
+  },
+
+  // Source: "Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity", Lex Fridman Podcast #452 (YouTube), published 2024-11-11.
+  {
+    id: "da-2024-asl3-next-year",
+    speaker: "Dario Amodei",
+    claim: "I would not be surprised at all if we hit ASL three next year. There was some concern that we might even hit it this year. That's still possible, that could still happen.",
+    said_on: "2024-11-11",
+    source_url: "https://www.youtube.com/watch?v=ugvHCXCOmm4",
+    source_time: "1:06:07",
+    deadline: "2025-12-31",
+    status: "happened",
+    evidence_url: "https://www.anthropic.com/news/activating-asl3-protections",
+    checked_on: "2026-12-13",
+    notes: "ASL-3 is a risk level in Anthropic's Responsible Scaling Policy. On May 22, 2025 Anthropic activated ASL-3 protections with the launch of Claude Opus 4, saying it could no longer clearly rule out ASL-3 risks; it had not yet determined that the model definitively passed the threshold. Deadline: \"next year\" = end of 2025."
+  },
+  {
+    id: "da-2024-swe-bench-90-in-a-year",
+    speaker: "Dario Amodei",
+    claim: "So in 10 months we've gone from 3% to 50% on this task, and I think in another year, we'll probably be at 90%. I mean, I don't know, but might even be less than that.",
+    said_on: "2024-11-11",
+    source_url: "https://www.youtube.com/watch?v=ugvHCXCOmm4",
+    source_time: "19:59",
+    deadline: "2025-11-11",
+    status: "not_happened",
+    evidence_url: "https://www.anthropic.com/news/claude-opus-4-5",
+    checked_on: "2026-12-13",
+    notes: "About SWE-bench, a benchmark of real-world software engineering tasks. He repeats it later (2:31:31): \"in another 10 months, we'll probably get pretty close. We'll be at least 90%.\" Claude Opus 4.5, released Nov 24, 2025 (after the deadline), was announced as the top model on SWE-bench Verified, with a reported 80.9%, below 90%."
+  },
+  {
+    id: "da-2024-powerful-ai-2026-2027",
+    speaker: "Dario Amodei",
+    chain: "ai-smarter-than-any-human",
+    claim: "If you just kind of like, and this is totally unscientific, but if you just kind of like eyeball the rate at which these capabilities are increasing, it does make you think that we'll get there by 2026 or 2027.",
+    said_on: "2024-11-11",
+    source_url: "https://www.youtube.com/watch?v=ugvHCXCOmm4",
+    source_time: "2:19:44",
+    deadline: "2027-12-31",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-13",
+    notes: "\"There\" is what he calls powerful AI: smarter than a Nobel Prize winner in most relevant fields. Hedged: \"I think the most likely is that there's some mild delay relative to that.\" Deadline: the upper end, end of 2027."
+  },
+  {
+    id: "da-2024-asl4-before-2030",
+    speaker: "Dario Amodei",
+    claim: "It's like very hard to say, but like I would be very, very surprised if it was like 2030. I think it's much sooner than that.",
+    said_on: "2024-11-11",
+    source_url: "https://www.youtube.com/watch?v=ugvHCXCOmm4",
+    source_time: "1:06:18",
+    deadline: "2029-12-31",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-13",
+    notes: "Answer to when Anthropic will reach ASL-4, the next risk level in its Responsible Scaling Policy. Checked against Anthropic announcing that a model required ASL-4 protections before 2030."
+  },
+
+  // Source: "Inside the Mind of Anthropic CEO Dario Amodei | The Circuit | Extended Interview", Bloomberg Originals (YouTube), published 2026-06-17.
+  {
+    id: "da-2026-mythos-class-downloadable-12m",
+    speaker: "Dario Amodei",
+    claim: "12 months from now, we'll have much better cyber capabilities, but the Mythos class cyber capabilities may just be available for, for anyone to, to download. Now, hopefully we'll have patched everything before then.",
+    said_on: "2026-06-17",
+    source_url: "https://www.youtube.com/watch?v=x2VHFgyawPE",
+    source_time: "1:01:37",
+    deadline: "2027-06-17",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-13",
+    notes: "About open-weight models, including Chinese ones, catching up with Anthropic's Mythos model at finding and exploiting software vulnerabilities. Hedged (\"may\"). Checked against a downloadable model publicly shown to match Mythos at cyber tasks."
+  },
+  {
+    id: "da-2026-mythos-general-release",
+    speaker: "Dario Amodei",
+    claim: "We're kind of gradually trying to open this up to a wider and wider set of people and eventually we believe that we should release mythos to, you know, to a general audience, but with kind of strong cyber safeguards.",
+    said_on: "2026-06-17",
+    source_url: "https://www.youtube.com/watch?v=x2VHFgyawPE",
+    source_time: "49:37",
+    deadline: "",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-13",
+    notes: "Mythos was kept to selected companies because of its cyber capabilities. No deadline. Checked against Anthropic making Mythos itself generally available; a separate, safeguarded model line does not count by itself."
   }
 ];
