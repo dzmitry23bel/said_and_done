@@ -1839,5 +1839,20 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-12-13",
     notes: "Mythos was kept to selected companies because of its cyber capabilities. No deadline. Checked against Anthropic making Mythos itself generally available; a separate, safeguarded model line does not count by itself."
+  },
+
+  // Source: "Behind the Curtain: A white-collar bloodbath", Axios (Jim VandeHei, Mike Allen), published 2025-05-28. Interview, wording as reported by Axios.
+  {
+    id: "da-2025-half-entry-level-jobs",
+    speaker: "Dario Amodei",
+    claim: "AI could wipe out half of all entry-level white-collar jobs — and spike unemployment to 10-20% in the next one to five years.",
+    said_on: "2025-05-28",
+    source_url: "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+    source_time: "",
+    deadline: "2030-05-28",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-14",
+    notes: "Axios paraphrase of the interview, not a verbatim quote; timestamp empty (print interview). Hedged (\"could\"). Deadline: the upper end, five years. Checked against half of entry-level white-collar jobs gone and US unemployment of 10-20% by the deadline."
   }
 ];
