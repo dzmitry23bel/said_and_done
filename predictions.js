@@ -1854,5 +1854,20 @@ const PREDICTIONS = [
     evidence_url: "",
     checked_on: "2026-12-14",
     notes: "Axios paraphrase of the interview, not a verbatim quote; timestamp empty (print interview). Hedged (\"could\"). Deadline: the upper end, five years. Checked against half of entry-level white-collar jobs gone and US unemployment of 10-20% by the deadline."
+  },
+
+  // Source: "Extended Interview: Anthropic CEO Dario Amodei", 60 Minutes (YouTube), published 2026-12-13.
+  {
+    id: "da-2026-chinese-models-find-crypto-flaws",
+    speaker: "Dario Amodei",
+    claim: "Anything we discover two months later it'll be discovered by the other frontier labs which indeed it was. Six to 12 months later it will be discovered by Chinese models and those models are often made openly available.",
+    said_on: "2026-12-13",
+    source_url: "https://www.youtube.com/watch?v=drOg1MMECHI",
+    source_time: "31:51",
+    deadline: "2027-12-13",
+    status: "pending",
+    evidence_url: "",
+    checked_on: "2026-12-14",
+    notes: "About flaws in widely used cryptography that, he says, Anthropic's models found around September 2026 and that other frontier labs then found too; he gave no details. Checked against a public report that a Chinese AI model found the same kind of cryptographic flaws. Deadline: the upper end, twelve months after publication."
   }
 ];
